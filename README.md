@@ -8,6 +8,12 @@ Deutsch · [Français](#français) · Remote · Projektbezogene Zusammenarbeit
 
 Einblicke in umgesetzte Arbeiten – mit echten Aufnahmen aus dokumentierten Testläufen, soweit diese zur Veröffentlichung geeignet sind.
 
+| Projekt | Überblick und Beitrag |
+|---|---|
+| [Afroshop – E-Commerce-Prototyp](projects/afroshop.md) | Produktkatalog, zweisprachige Suche, Produktkarten und Warenkorb. Desktop- und Mobilansichten der lokalen Anwendung. |
+| [Mehrsprachige Event-Webanwendung](projects/event-management.md) | Mehrsprachige Website, RSVP, Inhaltsverwaltung und Veranstaltungsorganisation. Testaufnahmen mit fiktiven Daten. |
+| [Buchungsplattform für Unterkünfte](projects/booking-platform.md) | Frontend-Beiträge zu einem bestehenden SaaS-Produkt: responsive Oberflächen, Fehlerbehebung, Design-Konsistenz und PWA. |
+
 ### 01 · Afroshop – E-Commerce-Webanwendung
 
 **Eigenes Demonstrationsprojekt** · React · TypeScript · Tailwind CSS
