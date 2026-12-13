@@ -30,7 +30,7 @@ Ein responsives, zweisprachiges Shop-Frontend für Einzelhändler mit einem Lebe
 
 Die dokumentierte Prüfung dieses lokalen Frontend-Stands umfasste 23 erfolgreiche automatisierte Funktionsszenarien und Kontrollen an fünf Bildschirmbreiten; zwei dabei gefundene Layoutprobleme wurden korrigiert und nachgeprüft. Build und TypeScript waren erfolgreich. Der globale Lint-Stand wies weiterhin bereits bestehende Befunde auf.
 
-**Status:** lokaler Prototyp. Eine öffentlich erreichbare Live-Demo ist derzeit nicht bestätigt; echte Bestellungen, Zahlungen und Verkaufsergebnisse werden nicht behauptet. Weitere Demonstration nach Absprache.
+**Status:** E-Commerce-Prototyp mit [Online-Vorschau](https://afro-market-hub.vibepreview.app/). Die aktuelle Erreichbarkeit der Vorschau wurde nicht unabhängig geprüft. Echte Bestellungen, Zahlungen und Verkaufsergebnisse werden nicht behauptet.
 
 ---
 
@@ -38,4 +38,4 @@ Die dokumentierte Prüfung dieses lokalen Frontend-Stands umfasste 23 erfolgreic
 
 Prototype e-commerce personnel en français et en allemand : catalogue, recherche, catégories, cartes produits et panier. Les captures ci-dessus proviennent de la recette locale du 29 novembre 2026 ; les produits et prix sont fictifs, les illustrations de produits générées par IA. La recette documente 23 scénarios fonctionnels automatisés réussis, des contrôles sur cinq largeurs et deux corrections de mise en page revérifiées. Build et TypeScript réussis ; le lint global conservait des anomalies préexistantes.
 
-**Statut :** prototype local, sans boutique commerciale en production confirmée ni preuve de vente réelle. Aucune URL publique de démonstration vérifiée.
+**Statut :** prototype e-commerce avec [aperçu en ligne](https://afro-market-hub.vibepreview.app/), dont l'accessibilité actuelle n'a pas été vérifiée indépendamment. Il ne s'agit pas d'une boutique commerciale en production confirmée ni d'une preuve de vente réelle.
