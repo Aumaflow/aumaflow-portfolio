@@ -33,7 +33,7 @@ Die Bilder stammen aus einer dokumentierten lokalen Browserprüfung im Dezember 
 
 Die dokumentierte isolierte Prüfung des Tisch- und Empfangsmoduls umfasste unter anderem 22 erfolgreiche P0-Browser-Szenarien, acht P1-Szenarien, sechs WebKit-Prüfungen sowie rollenbezogene Zugriffstests. Das ist eine Aussage über den geprüften Teststand, nicht eine Garantie für jede Produktivfunktion.
 
-**Status:** eigenes Event-Projekt; Teile der Anwendung wurden laut Lieferdokumentation bereitgestellt. Aus Gründen des Datenschutzes wird die private Veranstaltung nicht öffentlich als Live-Demo verlinkt. Eine anonymisierte Demonstration ist nach Absprache möglich.
+**Status:** eigenes Event-Projekt; Teile der Anwendung wurden laut Lieferdokumentation bereitgestellt. [Öffentliche Website ansehen](https://cabrel-claire.aumaflow.com). Der geschützte Verwaltungsbereich und private Gästedaten sind nicht Teil der öffentlichen Demonstration.
 
 ---
 
@@ -43,4 +43,4 @@ Application événementielle personnelle : site public trilingue, RSVP, contenu 
 
 La recette isolée du module tables/accueil rapporte notamment 22 parcours navigateur P0, huit P1 et six contrôles WebKit réussis ainsi que des vérifications des droits d'accès. Ces résultats concernent le candidat testé, pas toutes les fonctionnalités en production.
 
-**Statut :** projet personnel dont certains modules ont été publiés selon la documentation de livraison. L'accès à l'événement et aux données des invités n'est pas proposé comme démonstration commerciale publique.
+**Statut :** projet personnel dont certains modules ont été publiés selon la documentation de livraison. [Consulter le site public](https://cabrel-claire.aumaflow.com). L'administration privée et les données des invités restent exclues de la démonstration publique.
