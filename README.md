@@ -11,10 +11,10 @@ Einblicke in umgesetzte Arbeiten – mit echten Aufnahmen aus dokumentierten Tes
 | Projekt | Überblick und Beitrag | Website / Live-Demo |
 |---|---|---|
 | [Afroshop – E-Commerce-Prototyp](projects/afroshop.md) | Produktkatalog, zweisprachige Suche, Produktkarten und Warenkorb. Desktop- und Mobilansichten der lokalen Anwendung. | Öffentliche Demo noch nicht bestätigt |
-| [Mehrsprachige Event-Webanwendung](projects/event-management.md) | Mehrsprachige Website, RSVP, Inhaltsverwaltung und Veranstaltungsorganisation. Testaufnahmen mit fiktiven Daten. | Demo nach Absprache |
+| [Mehrsprachige Event-Webanwendung](projects/event-management.md) | Mehrsprachige Website, RSVP, Inhaltsverwaltung und Veranstaltungsorganisation. Testaufnahmen mit fiktiven Daten. | [cabrel-claire.aumaflow.com](https://cabrel-claire.aumaflow.com) |
 | [Lentah – Buchungsplattform für Unterkünfte](projects/booking-platform.md) | Frontend-Beiträge zu einem bestehenden SaaS-Produkt: responsive Oberflächen, Fehlerbehebung, Design-Konsistenz und PWA. | [lentah.com](https://lentah.com) |
 
-Die Website von Lentah ist separat von der Projektbeschreibung verlinkt. Die aktuelle Erreichbarkeit konnte nicht unabhängig bestätigt werden.
+Die öffentlichen Websites sind separat von den Projektbeschreibungen verlinkt. Die aktuelle Erreichbarkeit konnte nicht unabhängig bestätigt werden. Geschützte Verwaltungsbereiche und private Daten sind nicht Teil der öffentlichen Demonstration.
 
 ### 01 · Afroshop – E-Commerce-Webanwendung
 
