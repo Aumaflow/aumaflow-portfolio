@@ -4,9 +4,41 @@
 
 Deutsch · [Français](#français) · Remote · Projektbezogene Zusammenarbeit
 
-## Leistungen
+## Ausgewählte Projekte
 
-Ich unterstütze bei der Entwicklung und Weiterentwicklung von Websites und Webanwendungen: von einer gezielten Fehlerbehebung bis zu einer klar abgegrenzten Funktion oder einem automatisierten Prozess.
+Einblicke in umgesetzte Arbeiten – mit echten Aufnahmen aus dokumentierten Testläufen, soweit diese zur Veröffentlichung geeignet sind.
+
+### 01 · Afroshop – E-Commerce-Webanwendung
+
+**Eigenes Demonstrationsprojekt** · React · TypeScript · Tailwind CSS
+
+<a href="projects/afroshop.md"><img src="assets/afroshop/desktop.png" alt="Afroshop: tatsächliche Desktop-Ansicht der lokalen Shop-Demo" width="640"></a>
+
+Zweisprachiges Shop-Frontend mit Produktkatalog, Suche, responsiven Produktkarten und Warenkorb. Die gezeigten Produkte und Preise sind fiktiv.
+
+**[Projekt ansehen: Desktop, Mobilansicht und technische Details](projects/afroshop.md)**
+
+### 02 · Mehrsprachige Event-Webanwendung
+
+**Eigenes Projekt** · React · TypeScript · Supabase
+
+<a href="projects/event-management.md"><img src="assets/event/dashboard.png" alt="Event-Verwaltung: Dashboard mit fiktiven Testdaten" width="640"></a>
+
+Öffentliche Seiten in drei Sprachen, RSVP, Inhaltsverwaltung und geschützter Organisationsbereich. Die Abbildungen zeigen eine isolierte Testumgebung mit fiktiven Daten; identifizierende Kopfbereiche wurden entfernt.
+
+**[Projekt ansehen: Dashboard, mobile Organisation und technische Details](projects/event-management.md)**
+
+### 03 · Buchungsplattform für Unterkünfte
+
+**Beiträge zu einem bestehenden SaaS-Produkt** · React · TypeScript · GitHub
+
+Responsive Oberflächen, Frontend-Korrekturen, konsistentes Design, Dark Mode und PWA-Funktionalität. Es handelt sich um Beiträge zur bestehenden Plattform, nicht um eine alleinige Entwicklung des Gesamtprodukts.
+
+**[Projekt und technische Beiträge ansehen](projects/booking-platform.md)**
+
+Die Projektseiten beschreiben die belegten Arbeiten. Die Screenshots zeigen lokale Teststände, keine garantierte aktuelle Online-Version. Freigegebene Live-Demos und weitere Nachweise können im persönlichen Austausch ergänzt werden. Private Repositories und Daten Dritter bleiben geschützt.
+
+## Leistungen zum Festpreis
 
 | Leistung | Einstiegspreis | Typischer Umfang |
 |---|---:|---|
@@ -21,16 +53,6 @@ Die Preise sind unverbindliche Richtwerte für kleine Projekte. Umfang, technisc
 React · TypeScript · Tailwind CSS · Supabase · GitHub  
 HighLevel · Make.com · API-Integrationen · KI-gestützte Entwicklungsworkflows
 
-## Ausgewählte Projekte
-
-| Projekt | Beitrag | Technologien |
-|---|---|---|
-| Buchungsplattform für Unterkünfte | Beiträge zu einer bestehenden Plattform: mobile Oberflächen, einheitliches Design, Dark Mode und PWA-Installation. | React, TypeScript, GitHub |
-| Mehrsprachige Event-Website | Eigenes Projekt mit öffentlichen Seiten in drei Sprachen, RSVP-Formular, Administrationsbereich, Inhaltsverwaltung und Export von Rückmeldungen. | React, TypeScript, Supabase |
-| E-Commerce-Webanwendung | Prototyp mit Produktkatalog, Kollektionen, Warenkorb und beispielhaftem Bestellprozess. | React, TypeScript, Tailwind CSS |
-
-Die Referenzen sind anonymisiert. Bei der Buchungsplattform handelt es sich um Beiträge zu einem bestehenden Produkt, nicht um dessen vollständige Entwicklung. Der E-Commerce-Prototyp ist keine nachgewiesene Kundenreferenz. Detaillierte Demos und Quellcode aus privaten Projekten werden nur mit entsprechender Freigabe geteilt.
-
 ## Zusammenarbeit
 
 - Remote und projektbezogen, mit klar definiertem Leistungsumfang.
@@ -39,7 +61,7 @@ Die Referenzen sind anonymisiert. Bei der Buchungsplattform handelt es sich um B
 - Kommunikation auf Deutsch oder Französisch.
 - Verfügbarkeit und Liefertermin nach individueller Abstimmung.
 
-**Interesse an einer Zusammenarbeit?** Gerne bespreche ich ein konkretes technisches Anliegen oder einen ersten überschaubaren Auftrag. Kontaktmöglichkeiten werden nach Freigabe ergänzt; bei einer direkten Bewerbung kann über den verwendeten Kontaktkanal geantwortet werden.
+**Interesse an einer Zusammenarbeit?** Gerne bespreche ich ein konkretes technisches Anliegen oder einen ersten überschaubaren Auftrag. Bei einer direkten Bewerbung kann über den verwendeten Kontaktkanal geantwortet werden.
 
 ---
 
@@ -48,6 +70,16 @@ Die Referenzen sind anonymisiert. Bei der Buchungsplattform handelt es sich um B
 **Aumaflow — Développement web, applications SaaS et automatisation de processus.**
 
 J'accompagne les agences et les entreprises dans la création et l'amélioration de leurs applications web, la résolution de problèmes techniques et la mise en place d'intégrations ciblées.
+
+### Réalisations
+
+| Projet | Aperçu et contribution |
+|---|---|
+| [Afroshop — prototype e-commerce](projects/afroshop.md#français) | Catalogue, recherche bilingue, cartes produits et panier. Captures desktop et mobile de l'application locale. |
+| [Application événementielle](projects/event-management.md#français) | Site multilingue, RSVP, gestion de contenu et organisation. Captures de recette avec données fictives. |
+| [Plateforme de réservation](projects/booking-platform.md#français) | Contributions frontend à un SaaS existant : responsive, corrections, cohérence visuelle et PWA. |
+
+Les captures sont authentiques et proviennent des travaux réalisés, pas de maquettes présentées comme des applications. Les démos en ligne ne sont pas garanties par ces captures. Les références tierces et les données personnelles sont protégées.
 
 ### Prestations
 
@@ -59,14 +91,6 @@ J'accompagne les agences et les entreprises dans la création et l'amélioration
 
 Tarifs indicatifs de lancement. Le périmètre, le prix et le délai sont confirmés après étude des besoins.
 
-### Réalisations
-
-- **Plateforme de réservation** : contributions à une application existante, notamment interfaces mobiles, cohérence visuelle, mode sombre et installation PWA.
-- **Site événementiel multilingue** : projet personnel avec RSVP, administration, gestion de contenu et export.
-- **E-commerce** : prototype de catalogue, collections, panier et parcours de commande de démonstration.
-
 Technologies : React, TypeScript, Tailwind CSS, Supabase, GitHub, HighLevel, Make.com et intégrations API.
 
 Collaboration à distance, en français et en allemand, avec un périmètre défini et un tarif au forfait. Disponibilité sur accord préalable.
-
-Les références sont anonymisées. Aucun code privé, aucune donnée personnelle de tiers ni aucun résultat commercial non démontré ne sont publiés ici. Les démonstrations détaillées restent soumises aux autorisations nécessaires.
